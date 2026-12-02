@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { mainShowroom } from "@/lib/showroom";
 
 const outlets = [
   {
@@ -50,9 +51,6 @@ const outlets = [
   },
 ];
 
-const showroomAddress = "8 New Industrial Road, LHK 3, #01-02/03";
-const showroomPostal = "Singapore 536200";
-
 function directionsTo(address: string, postal: string) {
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${address}, ${postal}`)}`;
 }
@@ -83,18 +81,14 @@ export default function Showrooms() {
           <div className="showroom-feature-content">
             <h3>Main Showroom</h3>
             <address>
-              {showroomAddress}
+              {mainShowroom.address}
               <br />
-              {showroomPostal}
+              {mainShowroom.postal}
             </address>
             <dl className="showroom-details">
               <div>
                 <dt>Hours</dt>
-                <dd>
-                  Mon–Fri, 9 am–6 pm
-                  <br />
-                  Alternate Saturdays, 9 am–1 pm. Call to confirm.
-                </dd>
+                <dd>{mainShowroom.hours}</dd>
               </div>
               <div>
                 <dt>MRT</dt>
@@ -108,18 +102,18 @@ export default function Showrooms() {
             <div className="showroom-actions">
               <a
                 className="btn light"
-                href={directionsTo(showroomAddress, showroomPostal)}
+                href={directionsTo(mainShowroom.address, mainShowroom.postal)}
                 aria-label="Get directions to the WaterSource Main Showroom"
               >
                 Get directions
               </a>
-              <a className="showroom-phone" href="tel:+6564562355">
-                +65 6456 2355
+              <a className="showroom-phone" href={mainShowroom.phoneHref}>
+                {mainShowroom.hotline}
               </a>
             </div>
             <p className="showroom-appointments">
-              For an after-hours appointment, call{" "}
-              <a href="tel:+6593256199">+65 9325 6199</a>.
+              For an after-hours appointment, call the{" "}
+              <a href={mainShowroom.phoneHref}>hotline</a>.
             </p>
           </div>
         </article>

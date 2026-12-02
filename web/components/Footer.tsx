@@ -1,3 +1,4 @@
+import { mainShowroom } from "@/lib/showroom";
 import SectionLink from "./SectionLink";
 
 export default function Footer() {
@@ -19,19 +20,23 @@ export default function Footer() {
                 Showrooms
               </SectionLink>
             </b>
-            <p>8 New Industrial Road #01-02/03, LHK3, Singapore 536200</p>
+            <p>
+              {mainShowroom.address}, {mainShowroom.postal}
+            </p>
           </div>
           <div>
             <b>Contact</b>
             <p>
-              Hotline: +65 9683 1343
+              Hotline:{" "}
+              <a href={mainShowroom.phoneHref}>{mainShowroom.hotline}</a>
               <br />
-              Email: info@watersource.com.sg
+              Email:{" "}
+              <a href={`mailto:${mainShowroom.email}`}>{mainShowroom.email}</a>
             </p>
           </div>
           <div>
             <b>Hours</b>
-            <p>Mon–Fri, 9am–6pm</p>
+            <p>{mainShowroom.hours}</p>
           </div>
         </div>
         <div className="wrap disclaimer">
