@@ -6,30 +6,25 @@ const outlets = [
     name: "Great World",
     address: "1 Kim Seng Promenade, #02-135",
     postal: "Singapore 237994",
-    phone: "+65 6235 8801",
     hours: ["Daily, 10:30 am–8:30 pm, including public holidays"],
     mrt: "Great World (TE15), exit 6. Tiong Bahru (EW17) is an alternative.",
     buses: "5, 16, 75, 175, 195, 970",
-    filters: false,
   },
   {
     name: "Suntec City",
     address: "3 Temasek Boulevard, Tower 3, #02-704",
     postal: "Singapore 038983",
-    phone: "+65 6338 9765",
     hours: [
       "Mon, Tue, Thu and Fri, 10:30 am–9 pm",
       "Wed, weekends and public holidays, 11 am–9 pm",
     ],
     mrt: "Esplanade (CC3), Promenade (CC4/DT15) or City Hall (NS25/EW13)",
     buses: "10, 14, 16, 36, 70, 70M, 196, 196A",
-    filters: false,
   },
   {
     name: "Bukit Merah",
     address: "123 Bukit Merah Lane 1, #01-76",
     postal: "Singapore 150123",
-    phone: "+65 6473 0379",
     hours: [
       "Mon, Tue, Thu and Fri, 9:30 am–7 pm",
       "Wed, 10:30 am–7 pm",
@@ -37,17 +32,14 @@ const outlets = [
     ],
     mrt: "Commonwealth (EW20) with a bus connection to Alexandra Road",
     buses: "14, 33, 51, 61, 93, 100, 120, 195, 197",
-    filters: true,
   },
   {
     name: "Parkway Parade",
     address: "80 Marine Parade Road, #03-25",
     postal: "Singapore 449269",
-    phone: "+65 6345 8173",
     hours: ["Daily, 10:30 am–9 pm, including public holidays"],
     mrt: "Marine Parade (TE26), exit 1",
     buses: "43, 135, 197, 966",
-    filters: true,
   },
 ];
 
@@ -137,22 +129,6 @@ export default function Showrooms() {
                 <br />
                 {outlet.postal}
               </address>
-              {outlet.filters && (
-                <p className="showroom-filters">
-                  Replacement filters available
-                </p>
-              )}
-              <div className="showroom-outlet-links">
-                <a href={`tel:${outlet.phone.replaceAll(" ", "")}`}>
-                  {outlet.phone}
-                </a>
-                <a
-                  href={directionsTo(outlet.address, outlet.postal)}
-                  aria-label={`Get directions to Evergreen at ${outlet.name}`}
-                >
-                  Get directions
-                </a>
-              </div>
               <details>
                 <summary>Hours and transit</summary>
                 <dl className="showroom-details">

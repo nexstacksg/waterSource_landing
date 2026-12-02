@@ -100,16 +100,17 @@
 
 .showroom-phone,
 .showroom-appointments a,
-.showroom-outlet-links a,
 .showroom-footer-link {
   text-decoration: underline;
   text-underline-offset: 0.22em;
 }
 
-.showroom-phone,
-.showroom-outlet-links a {
+.showroom-phone {
   font-weight: 750;
   white-space: nowrap;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
 }
 
 .showroom-appointments {
@@ -176,30 +177,8 @@
   margin-top: 0.5rem;
 }
 
-.showroom-filters {
-  margin-top: 0.5rem;
-  color: #0b654e;
-  font-size: 0.875rem;
-  font-weight: 650;
-}
-
-.showroom-outlet-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 1.25rem;
-  margin-top: 0.4rem;
-  color: #075d79;
-  font-size: 0.9375rem;
-}
-
-.showroom-phone,
-.showroom-outlet-links a {
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
-}
-
 .showroom-outlets details {
+  margin-top: 0.75rem;
   border-top: 1px solid var(--line);
 }
 
