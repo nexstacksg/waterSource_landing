@@ -22,6 +22,7 @@ export default function EarlyDetection() {
             <img
               alt="Early detection science visual"
               src="/assets/ai-warning-signs.png"
+              loading="lazy"
             />
           </div>
         </div>

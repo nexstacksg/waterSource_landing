@@ -1,3 +1,5 @@
+import SectionLink from "./SectionLink";
+
 export default function Footer() {
   return (
     <>
@@ -12,7 +14,11 @@ export default function Footer() {
             </p>
           </div>
           <div>
-            <b>Showroom</b>
+            <b>
+              <SectionLink className="showroom-footer-link" href="/#showrooms">
+                Showrooms
+              </SectionLink>
+            </b>
             <p>8 New Industrial Road #01-02/03, LHK3, Singapore 536200</p>
           </div>
           <div>

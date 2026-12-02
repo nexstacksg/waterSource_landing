@@ -14,7 +14,9 @@ export default function Header() {
           </Link>
           <nav className="links">
             <SectionLink href="/#programs">Who is this for</SectionLink>
-            <SectionLink href="/#hidden-problem">About</SectionLink>
+            <SectionLink className="about-nav-link" href="/#about-us">
+              About Us
+            </SectionLink>
             <SectionLink href="/#founder">Founder</SectionLink>
             <SectionLink href="/#method">Method</SectionLink>
             <SectionLink href="/#bonus">Bonuses</SectionLink>

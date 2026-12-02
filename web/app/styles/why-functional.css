@@ -111,318 +111,320 @@
 .why-reason-card.is-expanded{
   height:auto;
 }
-.real-question-section{
-  background:linear-gradient(135deg,#075f82 0%,var(--blue) 52%,#0998b6 100%);
-  padding:110px 0 108px;
-}
-.real-question-wrap{
-  max-width:980px;
-  margin:0 auto;
-  text-align:center;
-}
-.real-question-kicker{
-  margin:0 0 26px;
-  color:#d7d9dc;
-  font-size:16px;
-  letter-spacing:.3em;
-  text-transform:uppercase;
-}
-.real-question-title{
-  margin:0 auto 30px;
-  max-width:1000px;
-  color:#ecf0f2;
-  font-family:"Playfair Display",Georgia,serif;
-  font-size:clamp(42px,3.8vw,62px);
-  line-height:1.08;
-  letter-spacing:-.02em;
-}
-.real-question-copy{
-  max-width:1080px;
-  margin:0 auto;
-}
-.real-question-lead{
-  margin:0 auto 28px;
-  max-width:1000px;
-  color:#e2e7ea;
-  font-size:clamp(25px,2.05vw,34px);
-  line-height:1.34;
-  font-weight:700;
-}
-.real-question-copy p:not(.real-question-lead):not(.real-question-note){
-  margin:0 auto 18px;
-  max-width:940px;
-  color:#c7cdd2;
-  font-size:clamp(18px,1.45vw,25px);
-  line-height:1.5;
-  font-weight:500;
-}
-.real-question-nowrap{
-  white-space:nowrap;
-}
-.real-question-note{
-  margin:30px auto 0;
-  max-width:920px;
-  color:#f0f3f5;
-  font-size:clamp(21px,1.65vw,28px);
-  line-height:1.42;
-  font-weight:800;
-  font-style:normal;
-}
-.experience-cta-section{
-  position:relative;
-  overflow:hidden;
-  padding:0;
-  background:#0c1720;
-}
-.experience-cta-bg{
-  position:relative;
-  padding:78px 0;
+.real-question-section {
+  --critical-shift-navy: #071f36;
+  --critical-shift-aqua: #8ce6f6;
+  padding-block: clamp(3rem, 6vw, 6rem) clamp(2.75rem, 4.5vw, 4.5rem);
   background:
-    linear-gradient(180deg,rgba(8,16,22,.2),rgba(8,16,22,.2)),
-    url("https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=2200&q=80")
-    center/cover no-repeat;
+    linear-gradient(0deg, var(--critical-shift-navy), transparent 48%),
+    linear-gradient(90deg, var(--critical-shift-navy) 38%, transparent 86%),
+    url("/assets/about/belief-water.webp") right 62% / auto 126% no-repeat
+      var(--critical-shift-navy);
 }
-.experience-cta-panel{
-  max-width:1380px;
-  margin:0 auto;
-  border-radius:46px;
-  border:1px solid rgba(235,242,246,.35);
-  background:rgba(30,60,73,.54);
-  backdrop-filter:blur(5px);
-  padding:64px 88px 56px;
-  text-align:center;
+
+.real-question-copy {
+  max-width: 40rem;
 }
-.experience-cta-panel h2{
-  color:#f2f4f6;
-  font-family:"Playfair Display",Georgia,serif;
-  font-size:clamp(34px,3.1vw,52px);
-  line-height:1.05;
-  letter-spacing:-.02em;
-  margin:0 0 20px;
+
+.real-question-copy .eyebrow,
+.real-question-copy h2 span {
+  color: var(--critical-shift-aqua);
 }
-.experience-cta-panel p{
-  color:#ebf0f3;
-  margin:0 auto 26px;
-  max-width:1360px;
-  font-size:clamp(20px,1.7vw,34px);
-  line-height:1.35;
-  font-weight:500;
+
+.real-question-copy h2 {
+  color: #f5fbff;
+  font-size: clamp(2.25rem, 4.1vw, 3.5rem);
+  line-height: 1.06;
+  text-wrap: balance;
 }
-.experience-cta-panel .btn{
-  min-width:320px;
-  min-height:70px;
-  border-radius:999px;
-  font-size:28px;
-  line-height:1;
-  font-weight:800;
-  box-shadow:0 12px 34px rgba(0,0,0,.24);
+
+.real-question-copy h2 span {
+  display: block;
 }
-.functional-water-section{
-  background:#0a6f8d;
-  padding:86px 0 78px;
+
+.real-question-copy .lead {
+  margin-top: clamp(1rem, 2vw, 1.5rem);
+  color: #e1f1fa;
 }
-.functional-water-shell{
-  max-width:var(--max);
+
+.real-question-details {
+  display: grid;
+  gap: 0.625rem;
+  margin-top: 1rem;
+  color: #c4dbe8;
+  font-size: 1rem;
+  line-height: 1.65;
 }
-.functional-water-head{
-  text-align:center;
-  color:#edf5fa;
-  margin-bottom:52px;
+
+.real-question-offer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 3rem;
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+  padding-top: clamp(1.5rem, 3vw, 2.25rem);
+  border-top: 1px solid rgba(140, 230, 246, 0.32);
 }
-.functional-water-head h2{
-  font-family:"Playfair Display",Georgia,serif;
-  font-size:clamp(42px,3.45vw,60px);
-  line-height:1.12;
-  letter-spacing:-.02em;
-  margin:0 0 18px;
-  color:#edf5fa;
+
+.real-question-offer h3 {
+  color: #f5fbff;
+  line-height: 1.1;
 }
-.functional-water-head p{
-  margin:0;
-  color:#e3edf3;
-  font-size:clamp(22px,1.6vw,30px);
-  line-height:1.45;
-  font-style:italic;
+
+.real-question-offer p {
+  max-width: 38rem;
+  margin-top: 0.625rem;
+  color: #e1f1fa;
+  line-height: 1.65;
 }
-.functional-water-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:26px;
+
+.real-question-offer strong {
+  font-weight: 700;
+  color: #fff;
 }
-.functional-panel{
-  background:linear-gradient(145deg,rgba(56,150,186,.38),rgba(20,118,155,.45));
-  border:1px solid rgba(185,232,246,.3);
-  border-radius:42px;
-  padding:36px 32px 34px;
-  color:#edf4f8;
-  text-align:left;
-  display:flex;
-  flex-direction:column;
-  height:564px;
+
+.real-question-offer .btn {
+  flex-shrink: 0;
+  gap: 0.75rem;
+  min-width: 10.5rem;
 }
-.functional-icon{
-  width:52px;
-  min-width:52px;
-  max-width:52px;
-  height:52px;
-  min-height:52px;
-  max-height:52px;
-  flex:0 0 52px;
-  aspect-ratio:1 / 1;
-  box-sizing:border-box;
-  border-radius:14px;
-  display:grid;
-  place-items:center;
-  background:rgba(135,207,229,.35);
-  color:#f7f9fb;
-  font-size:24px;
-  margin-bottom:20px;
-  background-repeat:no-repeat;
-  background-position:center;
-  background-size:22px 22px;
+
+.real-question-offer .btn:focus-visible {
+  outline: 2px solid var(--critical-shift-aqua);
+  outline-offset: 4px;
 }
-.functional-icon.left{background-image:url("/assets/functional-card-icon-left.svg")}
-.functional-icon.middle{background-image:url("/assets/functional-card-icon-middle.svg")}
-.functional-icon.right{background-image:url("/assets/functional-card-icon-right.svg")}
-.functional-panel h3{
-  color:#f1f6fa;
-  font-size:clamp(24px,1.7vw,34px);
-  line-height:1.15;
-  letter-spacing:-.015em;
-  margin:0 0 18px;
+
+@media (max-width: 980px) {
+  .real-question-section {
+    background:
+      linear-gradient(0deg, var(--critical-shift-navy), transparent 45%),
+      linear-gradient(90deg, var(--critical-shift-navy) 20%, rgba(7, 31, 54, 0.85) 65%, transparent),
+      url("/assets/about/belief-water.webp") right 54% / auto 100% no-repeat
+        var(--critical-shift-navy);
+  }
 }
-.functional-panel p{
-  color:#dcebf3;
-  font-size:clamp(13px,1vw,17px);
-  line-height:1.52;
-  margin:0 0 16px;
+
+@media (max-width: 640px) {
+  .real-question-section {
+    background:
+      linear-gradient(180deg, var(--critical-shift-navy) 25%, rgba(7, 31, 54, 0.77) 67%, var(--critical-shift-navy) 94%),
+      url("/assets/about/belief-water.webp") 72% 72% / auto 62% no-repeat
+        var(--critical-shift-navy);
+  }
+
+  .real-question-offer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
 }
-.functional-panel ul{
-  margin:16px 0 0;
-  padding-left:0;
-  list-style:none;
+
+.functional-water-section {
+  --functional-ink: #102d43;
+  --functional-body: #405664;
+  --functional-accent: #087493;
+  --functional-line: #cfe4eb;
+  padding-block: clamp(3.75rem, 7vw, 6.5rem);
+  background:
+    radial-gradient(ellipse at 50% 0%, #ddf3f9, transparent 56%),
+    linear-gradient(180deg, #f4fafc, #fff);
 }
-.functional-panel li{
-  color:#edf4f8;
-  font-size:clamp(13px,1vw,17px);
-  line-height:1.52;
-  margin:10px 0;
-  position:relative;
-  padding-left:20px;
+
+.functional-water-head {
+  max-width: 48rem;
+  margin: 0 auto clamp(1.875rem, 4vw, 3rem);
+  text-align: center;
 }
-.functional-panel li:before{
-  content:"";
-  position:absolute;
-  left:0;
-  top:.62em;
-  width:8px;
-  height:8px;
-  border-radius:50%;
-  background:#ff9800;
+
+.functional-water-head h2 {
+  color: var(--functional-ink);
+  font-size: clamp(2.25rem, 4.2vw, 3.75rem);
+  line-height: 1.04;
+  text-wrap: balance;
 }
-.functional-panel-content{
-  overflow:hidden;
-  flex:1 1 auto;
-  min-height:0;
+
+.functional-water-head .lead {
+  max-width: 38rem;
+  margin: 1rem auto 0;
+  color: var(--functional-body);
+  text-wrap: pretty;
 }
-.functional-readmore-btn{
-  display:none;
-  margin-top:4px;
-  align-self:flex-start;
-  border:0;
-  background:transparent;
-  color:#d7f3fa;
-  font-size:clamp(13px,1vw,17px);
-  font-weight:700;
-  line-height:1.1;
-  padding:0;
-  cursor:pointer;
-  text-decoration:underline;
+
+.functional-water-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2.4vw, 1.5rem);
 }
-.functional-readmore-btn:hover{
-  text-decoration:underline;
+
+.functional-panel {
+  min-width: 0;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  border: 1px solid var(--functional-line);
+  border-radius: clamp(1.25rem, 2.5vw, 1.75rem);
+  background: #fff;
+  box-shadow: 0 0.75rem 2.25rem rgba(8, 59, 78, 0.06);
+  color: var(--functional-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
 }
-.functional-panel.is-expanded{
-  height:auto!important;
+
+.functional-panel-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  margin-bottom: 1rem;
 }
-.functional-panel.is-expanded .functional-panel-content{
-  max-height:none!important;
+
+.functional-panel h3 {
+  color: var(--functional-ink);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  line-height: 1.13;
+  text-wrap: balance;
 }
-.functional-icon-list{
-  list-style:none;
-  margin:24px 0 0;
-  padding-left:0;
+
+.functional-icon {
+  width: 3rem;
+  aspect-ratio: 1;
+  flex: none;
+  border-radius: 0.875rem;
+  background-color: var(--functional-accent);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 1.375rem;
 }
-.functional-panel .functional-icon-list{
-  padding-left:0;
+
+.functional-icon.left {
+  background-image: url("/assets/functional-card-icon-left.svg");
 }
-.functional-check-list{
-  list-style:none;
-  margin:6px 0 10px;
-  padding-left:0;
+
+.functional-icon.middle {
+  background-image: url("/assets/functional-card-icon-middle.svg");
 }
-.functional-check-list li{
-  position:relative;
-  margin:8px 0;
-  padding-left:26px;
+
+.functional-icon.right {
+  background-color: #0d607b;
+  background-image: url("/assets/functional-card-icon-right.svg");
 }
-.functional-check-list li:before{
-  content:"\2713";
-  position:absolute;
-  left:0;
-  top:0.02em;
-  color:#ff9800;
-  font-weight:800;
+
+.functional-panel ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
-.functional-icon-list li{
-  display:flex;
-  align-items:flex-start;
-  gap:18px;
-  margin:16px 0;
-  padding-left:0;
+
+.functional-panel li {
+  margin: 0;
 }
-.functional-icon-list li:before{display:none}
-.functional-point-icon{
-  flex:0 0 22px;
-  width:22px;
-  height:22px;
-  text-align:center;
-  color:#ff9800;
-  display:inline-block;
-  background-repeat:no-repeat;
-  background-position:center;
-  background-size:contain;
-  font-size:0;
-  line-height:0;
+
+.functional-panel .functional-points {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 1.125rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--functional-line);
 }
-.functional-point-icon.leaf{
-  background-image:url("/assets/functional-icon-leaf.svg");
+
+.functional-points li {
+  display: grid;
+  grid-template-columns: 0.5rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.75rem;
 }
-.functional-point-icon.cycle{
-  background-image:url("/assets/functional-icon-cycle.svg");
+
+.functional-points li::before {
+  content: "";
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 50%;
+  background: var(--functional-accent);
+  transform: translateY(-0.15em);
 }
-.functional-point-icon.bolt{
-  background-size:22px 22px;
+
+.functional-minerals {
+  grid-column: 1 / -1;
+  background: linear-gradient(125deg, #fff 10%, #edf8fc 100%);
 }
-.functional-point-icon.leaf,
-.functional-point-icon.cycle{
-  background-size:20px 20px;
+
+.functional-minerals-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 4vw, 3rem);
 }
-.functional-point-icon.bolt{
-  background-image:url("/assets/functional-icon-bolt.svg");
+
+.functional-minerals-copy p + p {
+  margin-top: 0.5rem;
 }
-.functional-note{
-  margin-top:34px;
-  border:1px solid rgba(176,228,244,.32);
-  border-radius:28px;
-  background:rgba(10,109,141,.42);
-  padding:16px 20px;
-  text-align:center;
-  color:#edf4f8;
-  font-size:clamp(24px,1.6vw,31px);
-  line-height:1.4;
-  font-style:italic;
+
+.functional-panel .functional-minerals-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.875rem;
 }
+
+.functional-minerals-list li {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--functional-line);
+  border-radius: 999px;
+  background: #f1f9fc;
+  color: #0a5e78;
+  font-weight: 700;
+}
+
+.functional-minerals-support {
+  padding-inline-start: clamp(1.25rem, 4vw, 3rem);
+  border-inline-start: 1px solid var(--functional-line);
+}
+
+.functional-minerals-support strong {
+  color: var(--functional-ink);
+}
+
+.functional-panel .functional-support-list {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.625rem;
+}
+
+.functional-support-list li {
+  display: grid;
+  grid-template-columns: 1.25rem minmax(0, 1fr);
+  gap: 0.5rem;
+}
+
+.functional-minerals-summary {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--functional-line);
+  color: var(--functional-ink);
+}
+
+.functional-minerals-summary p + p {
+  font-weight: 600;
+}
+
+.functional-note {
+  margin-top: 1.25rem;
+  padding: 0.5rem 1rem;
+  border-inline-start: 3px solid var(--functional-accent);
+  color: var(--functional-body);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .functional-water-grid,
+  .functional-minerals-content {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .functional-minerals-support {
+    padding: 1rem 0 0;
+    border-inline-start: 0;
+    border-top: 1px solid var(--functional-line);
+  }
+}
+
 .video-section .wrap{
   max-width:var(--max);
   margin-left:auto;
@@ -473,51 +475,6 @@
   }
   .why-reason-card h3{font-size:34px}
   .why-reason-card p,.why-reason-card li{font-size:18px}
-  .real-question-section{padding:82px 0}
-  .real-question-kicker{font-size:13px;letter-spacing:.25em}
-  .real-question-title{font-size:38px}
-  .real-question-lead{font-size:23px}
-  .real-question-copy p:not(.real-question-lead):not(.real-question-note){font-size:17px}
-  .real-question-nowrap{white-space:normal}
-  .real-question-note{font-size:19px}
-  .experience-cta-bg{padding:46px 0}
-  .experience-cta-panel{
-    margin:0 16px;
-    border-radius:28px;
-    padding:34px 20px 30px;
-  }
-  .experience-cta-panel h2{font-size:34px;margin-bottom:14px}
-  .experience-cta-panel p{font-size:22px;margin-bottom:20px}
-  .experience-cta-panel .btn{
-    min-width:0;
-    width:100%;
-    min-height:56px;
-    font-size:24px;
-  }
-  .functional-water-section{padding:58px 0 56px}
-  .functional-water-head{margin-bottom:30px}
-  .functional-water-head h2{font-size:36px}
-  .functional-water-head p{font-size:20px}
-  .functional-water-grid{grid-template-columns:1fr;gap:18px}
-  .functional-panel{
-    border-radius:26px;
-    padding:24px 20px 22px;
-  }
-  .functional-icon{
-    width:68px;
-    min-width:68px;
-    max-width:68px;
-    height:68px;
-    min-height:68px;
-    max-height:68px;
-    flex:0 0 68px;
-    border-radius:18px;
-    font-size:30px;
-    margin-bottom:16px;
-  }
-  .functional-panel h3{font-size:28px}
-  .functional-panel p,.functional-panel li{font-size:16px}
-  .functional-note{margin-top:18px;font-size:19px}
   .why-question-card h3{font-size:24px}
   .why-question-card p,.why-doc-cta p{font-size:15px}
   .why-doc-cta h3{font-size:22px}

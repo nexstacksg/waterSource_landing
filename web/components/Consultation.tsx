@@ -1,3 +1,5 @@
+import SectionLink from "./SectionLink";
+
 export default function Consultation() {
   return (
     <>
@@ -14,6 +16,9 @@ export default function Consultation() {
               <a className="btn orange" href="tel:+6596831343">
                 Speak to a WaterSource specialist
               </a>
+              <SectionLink className="btn light" href="#showrooms">
+                Find a showroom
+              </SectionLink>
             </div>
           </div>
           <div className="offer-stack">

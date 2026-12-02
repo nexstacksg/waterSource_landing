@@ -173,75 +173,12 @@ export default function SiteInteractions() {
         });
     }
 
-    const functionalBindings: ButtonBinding[] = [];
-
-    function initializeFunctionalPanels() {
-      const panels = document.querySelectorAll<HTMLElement>(
-        ".functional-water-grid .functional-panel",
-      );
-      if (!panels.length) return;
-      const baseHeight = 564;
-
-      panels.forEach((panel) => {
-        const heading = panel.querySelector<HTMLElement>(":scope > h3");
-        if (!heading) return;
-
-        const { content, button } = ensureExpandableStructure({
-          root: panel,
-          contentClass: "functional-panel-content",
-          buttonClass: "functional-readmore-btn",
-          headingSelector: "h3",
-        });
-
-        if (!functionalBindings.some((binding) => binding.button === button)) {
-          const handler = () => {
-            const expanded = panel.classList.toggle("is-expanded");
-            panel.style.height = expanded
-              ? "auto"
-              : panel.dataset.baseHeight || "";
-            content.style.maxHeight = expanded
-              ? "none"
-              : panel.dataset.collapsedMax || "";
-            button.textContent = expanded ? "Show less" : "Read more";
-            button.setAttribute("aria-expanded", String(expanded));
-          };
-          button.addEventListener("click", handler);
-          functionalBindings.push({ button, handler });
-        }
-
-        panel.classList.remove("is-expanded");
-        panel.style.height = `${baseHeight}px`;
-        panel.dataset.baseHeight = `${baseHeight}px`;
-        content.style.maxHeight = "none";
-        button.style.display = "none";
-        button.textContent = "Read more";
-        button.setAttribute("aria-expanded", "false");
-
-        const headingHeight = heading.getBoundingClientRect().height;
-        const buttonHeight = button.getBoundingClientRect().height || 28;
-        const availableWithoutButton = baseHeight - headingHeight - 12;
-
-        if (content.scrollHeight > availableWithoutButton) {
-          button.style.display = "inline-flex";
-          const available = baseHeight - headingHeight - buttonHeight - 18;
-          panel.dataset.collapsedMax = `${Math.max(0, available)}px`;
-          content.style.maxHeight = panel.dataset.collapsedMax;
-        }
-      });
-    }
-
     initializeWhyCards();
-    initializeFunctionalPanels();
     window.addEventListener("resize", initializeWhyCards);
-    window.addEventListener("resize", initializeFunctionalPanels);
 
     cleanup.push(() => {
       window.removeEventListener("resize", initializeWhyCards);
-      window.removeEventListener("resize", initializeFunctionalPanels);
       whyBindings.forEach(({ button, handler }) =>
-        button.removeEventListener("click", handler),
-      );
-      functionalBindings.forEach(({ button, handler }) =>
         button.removeEventListener("click", handler),
       );
     });

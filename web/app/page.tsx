@@ -1,9 +1,9 @@
+import AboutUs from "@/components/AboutUs";
 import AiPreventive from "@/components/AiPreventive";
 import AiWhy from "@/components/AiWhy";
 import Consultation from "@/components/Consultation";
 import CoreSystems from "@/components/CoreSystems";
 import EarlyDetection from "@/components/EarlyDetection";
-import ExperienceCta from "@/components/ExperienceCta";
 import Faq from "@/components/Faq";
 import Footer from "@/components/Footer";
 import Founder from "@/components/Founder";
@@ -19,6 +19,7 @@ import Proof from "@/components/Proof";
 import Properties from "@/components/Properties";
 import RealQuestion from "@/components/RealQuestion";
 import Reviews from "@/components/Reviews";
+import Showrooms from "@/components/Showrooms";
 import SiteInteractions from "@/components/SiteInteractions";
 import StickySubnav from "@/components/StickySubnav";
 import Testimonials from "@/components/Testimonials";
@@ -38,16 +39,17 @@ export default function HomePage() {
         <Programs />
         <HiddenProblem />
         <Proof />
-        <Method />
+        <AboutUs />
         <Founder />
+        <Method />
         <Properties />
         <RealQuestion />
-        <ExperienceCta />
         <FunctionalWater />
         <Testimonials />
         <Videos />
         <Products />
         <Consultation />
+        <Showrooms />
         <AiWhy />
         <AiPreventive />
         <EarlyDetection />

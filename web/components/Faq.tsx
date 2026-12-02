@@ -79,6 +79,77 @@ export default function Faq() {
               the product demonstration.
             </p>
           </details>
+          <details>
+            <summary>Why do cells lose water?</summary>
+            <p>
+              Cells can lose water when the fluid around them becomes more
+              concentrated. Your body absorbs drinking water and regulates how
+              it moves between the blood, tissues and cells. Dehydration occurs
+              when you lose more fluid than you take in, for example through
+              heavy sweating, vomiting or diarrhea.
+            </p>
+          </details>
+          <details>
+            <summary>Does ORP tell you if water is safe to drink?</summary>
+            <p>
+              Oxidation-reduction potential (ORP) describes how readily water
+              can participate in oxidation and reduction reactions. Drinking
+              water safety depends on treatment and testing for harmful germs
+              and chemicals. PUB monitors Singapore’s tap water and says it is
+              safe to drink directly from the tap.
+            </p>
+          </details>
+          <details>
+            <summary>How do free radicals relate to aging?</summary>
+            <p>
+              Free radicals have an unpaired electron and form naturally during
+              normal cell activity. When oxidative stress overwhelms the body’s
+              defenses, it can damage DNA, proteins and cell membranes. Aging
+              and chronic disease involve many biological processes, including
+              changes in how cells repair damage.
+            </p>
+          </details>
+          <details>
+            <summary>What does “Mega H−” mean?</summary>
+            <p>
+              H− denotes hydride, a negatively charged form of hydrogen.
+              Hydrogen-rich water contains dissolved molecular hydrogen (H₂).
+              Vitamins C and E are dietary antioxidants. Early lab studies
+              explored how H₂ affects oxidative stress, and claims that
+              hydrogen-rich water is more effective than these vitamins would
+              require comparative evidence in people.
+            </p>
+          </details>
+          <details>
+            <summary>Can human cells only divide about 50 times?</summary>
+            <p>
+              The figure comes from lab studies in which populations of certain
+              human connective tissue cells roughly doubled 50 times before they
+              stopped dividing. This observation is known as the Hayflick limit.
+              Different cell types have different capacities for division, and
+              human lifespan depends on many factors.
+            </p>
+          </details>
+          <details>
+            <summary>Are water ionizers medical devices?</summary>
+            <p>
+              Classification depends on the model, its intended use and the
+              country. Japan has a certification standard for certain household
+              ionizers that produce alkaline water for relief of
+              gastrointestinal symptoms. In Singapore, search for the specific
+              model in the Health Sciences Authority’s medical device register.
+            </p>
+          </details>
+          <details>
+            <summary>Can a water system change “water memory”?</summary>
+            <p>
+              Hydrogen bonds in liquid water continually rearrange. Claims that
+              drinking water retains electrical imprints or holds a stable
+              hexagonal structure lack reliable evidence. The performance of a
+              filter, including a PI ceramic filter, is measured by which
+              contaminants it reduces and by how much.
+            </p>
+          </details>
         </div>
       </section>
     </>
